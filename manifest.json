@@ -1,0 +1,22 @@
+{
+  "format_version": 2,
+  "header": {
+    "description": "TikTok: @betmc2411 [https://tiktok.com/@betmc2411]\nNOTE: REQUIRED RESOURCE PACK BetMC UI v1-beta 2 OR NEWER",
+    "name": "Zerotwo",
+    "uuid": "8d20b102-5f5d-43c5-96da-c68b1ce5dce9",
+    "version": [ 1, 0, 0 ],
+    "min_engine_version": [ 1, 17, 0 ]
+  },
+  "subpacks": [
+    { "folder_name": "0", "name": "§bNo Animation (Static Background)", "memory_tier": 2 },
+    { "folder_name": "1080", "name": "§d 1080P 30FPS Quality [HIGHER PERFORMANCE REQUIREMENTS]", "memory_tier": 2 }
+  ],
+  "modules": [
+    {
+      "description": "By Auski",
+      "type": "resources",
+      "uuid": "3ff90b46-f5ab-43d2-b43c-f536487e778a",
+      "version": [ 1, 0, 0 ]
+    }
+  ]
+}
